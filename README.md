@@ -9,7 +9,7 @@ The website is designed with a **modern, responsive, and clean UI** to present m
 
 ## 🌐 Live Portfolio
 
-🔗 **Portfolio:**https://amanyadav1913.github.io/portfolio-website/
+🔗 **Portfolio: https://amanyadav1913.github.io/portfolio-website/
 
 ---
 
@@ -205,7 +205,7 @@ I am currently focusing on:
 ## 📫 Connect With Me
 
 * 💼 LinkedIn: www.linkedin.com/in/amanyadav86
-* 🐙 GitHub: [Your GitHub Profile](#)
+* 🐙 GitHub: https://github.com/Amanyadav1913/Amanyadav1913
 * 📧 Email: amanku12090@gmail.com
 * 🌐 Portfolio: https://amanyadav1913.github.io/portfolio-website/
 
@@ -220,4 +220,4 @@ If you like this portfolio, consider giving the repository a ⭐ on GitHub!
 ### 👨‍💻 Built with ❤️ by Aman
 
 **Learning • Building • Improving 🚀**
-ction application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+
