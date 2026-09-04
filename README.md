@@ -9,7 +9,7 @@ The website is designed with a **modern, responsive, and clean UI** to present m
 
 ## 🌐 Live Portfolio
 
-🔗 **Portfolio:** [Add Your Live Website Link Here]
+🔗 **Portfolio:**https://amanyadav1913.github.io/portfolio-website/
 
 ---
 
@@ -206,8 +206,8 @@ I am currently focusing on:
 
 * 💼 LinkedIn: www.linkedin.com/in/amanyadav86
 * 🐙 GitHub: [Your GitHub Profile](#)
-* 📧 Email: [Your Email](mailto:your-email@example.com)
-* 🌐 Portfolio: [Your Portfolio](#)
+* 📧 Email: amanku12090@gmail.com
+* 🌐 Portfolio: https://amanyadav1913.github.io/portfolio-website/
 
 ---
 
