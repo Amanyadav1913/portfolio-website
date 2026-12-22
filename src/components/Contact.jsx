@@ -149,7 +149,7 @@ export default function Contact() {
           
             {/* leetcode profile */}
             <a
-              href="https://leetcode.com/u//"
+              href=""
               target="_blank"
               rel="noreferrer"
               className="group flex items-center gap-5 p-6 rounded-3xl
