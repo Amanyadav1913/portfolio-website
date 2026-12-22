@@ -162,7 +162,7 @@ export default function Contact() {
               <div>
                 <h3 className="text-white font-bold">LeetCode</h3>
                 <p className="text-gray-400">
-                 @Amanyadav9955
+                 @Amanyadav995
                 </p>
               </div>
             </a>
